@@ -32,6 +32,19 @@ Divisão das contribuições
 - Ryan Pietro: Funções, cálculos, relatórios e integração do programa.
 - Maria Alice: Testes, revisão do código, documentação e organização do GitHub.
 
+  Como executar o programa
+
+O projeto foi desenvolvido utilizando a linguagem Portugol e o ambiente Portugol Web.
+
+Para executar o programa:
+
+1. Acesse o site "Portugol Web" (https://portugol.dev/).
+2. Abra o ambiente de programação.
+3. Copie o código do arquivo "Mercadinho.por".
+4. Cole o código no editor do Portugol Web.
+5. Clique na opção de executar para iniciar o programa.
+6. Utilize o menu principal para acessar as funcionalidades do sistema.
+
 
 Arquivos do projeto
 
