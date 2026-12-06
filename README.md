@@ -1,1 +1,45 @@
 # Logica-2026-mercadinho
+Sistema de Gerenciamento de Mercadinho
+Integrantes
+
+1. Maria Alice
+2. Levy
+3. José Luiz
+4. Ryan Pietro
+5. Ana Júlia
+
+Objetivo
+
+Desenvolver um sistema utilizando a linguagem Portugol, colocando em prática os conhecimentos adquiridos durante as aulas de Lógica de Programação.
+
+Funcionalidades
+
+- Menu principal interativo.
+- Cadastro de produtos.
+- Listagem de produtos cadastrados.
+- Consulta de produtos.
+- Realização de vendas.
+- Cálculos relacionados às vendas.
+- Geração de relatórios.
+- Validação de informações.
+- Opção para encerrar o programa.
+  
+Divisão das contribuições
+
+- Ana Júlia: Levantamento das necessidades, funcionalidades e desenho do menu.
+- Levy: Cadastro, consultas e organização dos vetores.
+- José Luiz: Regras de negócio, decisões condicionais e validações.
+- Ryan Pietro: Funções, cálculos, relatórios e integração do programa.
+- Maria Alice: Testes, revisão do código, documentação e organização do GitHub.
+
+
+Arquivos do projeto
+
+- "programa.por": Código-fonte completo do sistema.
+- "README.md": Documentação do projeto.
+
+EEEP Maria Cavalcante Costa
+
+Trabalho Final – Lógica de Programação
+
+Ano: 2026
